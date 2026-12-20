@@ -13,7 +13,20 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 Add Code Here
+# Complex number creation in Python
+
+a = int(input())
+b = int(input())
+
+x = complex(a, b)
+
+print(x)
+print(x.real)
+print(x.imag)
 
 ## Output
+<img width="1267" height="391" alt="image" src="https://github.com/user-attachments/assets/819ef921-fcfe-4e9e-a5b3-283060f63e37" />
+
 
 ## Result
+Thus, the Python program to read two integers, create a complex number using them, and print the complex number along with its real and imaginary parts was written and executed successfully, and the output was verified.
